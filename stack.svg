@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 56" width="1000" height="56" role="img" aria-label="Technologies : React, Vue.js, Node.js, TypeScript, Express, Laravel, PHP, MySQL, PostgreSQL, MongoDB, Flutter, Docker, Git">
+  <style>
+    text { font: 20px 'Courier New', monospace; fill: #F5F2EC; }
+    .piste { animation: defile 28s linear infinite; }
+    @keyframes defile { to { transform: translateX(-1300px); } }
+  </style>
+  <rect width="1000" height="56" fill="#0D0D0D"/>
+  <rect y="0" width="1000" height="2" fill="#FF6A13"/>
+  <g class="piste">
+    <text x="0" y="36" textLength="1300">REACT  /  VUE.JS  /  NODE.JS  /  TYPESCRIPT  /  EXPRESS  /  LARAVEL  /  PHP  /  MYSQL  /  POSTGRESQL  /  MONGODB  /  FLUTTER  /  DOCKER  /  GIT  /</text>
+    <text x="1300" y="36" textLength="1300">REACT  /  VUE.JS  /  NODE.JS  /  TYPESCRIPT  /  EXPRESS  /  LARAVEL  /  PHP  /  MYSQL  /  POSTGRESQL  /  MONGODB  /  FLUTTER  /  DOCKER  /  GIT  /</text>
+  </g>
+</svg>
