@@ -58,6 +58,15 @@ Sorti de la formation de **Sonatel Academy** (promotion 8), j'ai aussi fait deux
 
 </div>
 
+## 🐍 Mes contributions
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mbackeabdoul/mbackeabdoul/output/github-snake-dark.svg" />
+  <img alt="Serpent des contributions" src="https://raw.githubusercontent.com/mbackeabdoul/mbackeabdoul/output/github-snake.svg" />
+</picture>
+</div>
+
 ---
 
 <div align="center">
