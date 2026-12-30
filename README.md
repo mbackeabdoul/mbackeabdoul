@@ -8,6 +8,7 @@
 
 <br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-abdoulkhoudoss.netlify.app-0D0D0D?style=flat-square&logo=netlify&logoColor=FF6A13&labelColor=0D0D0D&color=2B2B2B)](https://abdoulkhoudoss.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdoul%20Khoudoss-0D0D0D?style=flat-square&logo=linkedin&logoColor=FF6A13&labelColor=0D0D0D&color=2B2B2B)](https://www.linkedin.com/in/abdou-khoudoss-mbacke-bb7746185/)
 [![Email](https://img.shields.io/badge/Email-khoudossmbacke18@gmail.com-0D0D0D?style=flat-square&logo=gmail&logoColor=FF6A13&labelColor=0D0D0D&color=2B2B2B)](mailto:khoudossmbacke18@gmail.com)
 [![Dakar](https://img.shields.io/badge/Dakar-S%C3%A9n%C3%A9gal-0D0D0D?style=flat-square&labelColor=FF6A13&color=0D0D0D)](https://github.com/mbackeabdoul)
@@ -72,7 +73,12 @@ Sorti de la formation de **Sonatel Academy** (promotion 8), j'ai fait deux stage
 </td>
 </tr>
 <tr>
-<td colspan="2" align="center">
+<td>
+<a href="https://github.com/mbackeabdoul/portfolio-AKM">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=portfolio-AKM&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Portfolio AKM" />
+</a>
+</td>
+<td>
 <a href="https://github.com/mbackeabdoul/Nu-dem-front">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=Nu-dem-front&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Nu Dem" />
 </a>
