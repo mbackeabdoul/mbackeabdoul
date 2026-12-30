@@ -24,36 +24,36 @@
 <tr>
 <td>
 <a href="https://github.com/mbackeabdoul/portfolio-AKM">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=portfolio-AKM&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Portfolio AKM" />
+<img src="./cards/portfolio-AKM.svg" alt="Portfolio AKM" />
 </a>
 </td>
 <td>
 <a href="https://github.com/mbackeabdoul/TINGMA">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=TINGMA&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Tingma" />
+<img src="./cards/TINGMA.svg" alt="Tingma" />
 </a>
 </td>
 </tr>
 <tr>
 <td>
 <a href="https://github.com/mbackeabdoul/Kaay_jang">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=Kaay_jang&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Kaay Jang" />
+<img src="./cards/Kaay_jang.svg" alt="Kaay Jang" />
 </a>
 </td>
 <td>
 <a href="https://github.com/mbackeabdoul/kaay-jang-backend">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=kaay-jang-backend&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Kaay Jang Backend" />
+<img src="./cards/kaay-jang-backend.svg" alt="Kaay Jang Backend" />
 </a>
 </td>
 </tr>
 <tr>
 <td>
 <a href="https://github.com/mbackeabdoul/reservation-salles">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=reservation-salles&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="CampusRoom" />
+<img src="./cards/reservation-salles.svg" alt="CampusRoom" />
 </a>
 </td>
 <td>
 <a href="https://github.com/mbackeabdoul/Wanteerma">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=Wanteerma&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Wanteerma" />
+<img src="./cards/Wanteerma.svg" alt="Wanteerma" />
 </a>
 </td>
 </tr>
@@ -102,7 +102,7 @@ Sorti de la formation de **Sonatel Academy** (promotion 8) et certifié à **Bak
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mbackeabdoul&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&langs_count=6" alt="Langages les plus utilisés" />
+<img src="./cards/top-langs.svg" alt="Langages les plus utilisés" />
 
 <br/><br/>
 
