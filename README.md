@@ -17,6 +17,14 @@
 
 <br/>
 
+## À propos
+
+Je suis passé du daara au développement. J'y ai appris la patience, et je l'applique au code : je comprends un problème à fond avant de construire la solution.
+
+Formé à la **Sonatel Academy** (promotion 8) et certifié à **Bakeli School of Technology**, je conçois et déploie des applications **web et mobile complètes**, de l'analyse du besoin et de la modélisation jusqu'à la mise en production et à la maintenance.
+
+<br/>
+
 ## Projets phares
 
 <div align="center">
@@ -62,16 +70,6 @@
 
 <br/>
 
-## À propos
-
-Je suis passé du daara au développement. J'y ai appris la patience, et je l'applique au code : je comprends un problème à fond avant de construire la solution.
-
-Sorti de la formation de **Sonatel Academy** (promotion 8) et certifié à **Bakeli School of Technology**, j'ai fait deux stages, dont un en **télétravail**, et je construis des applications **web et mobile complètes**, de l'analyse du besoin jusqu'au déploiement et à la maintenance.
-
-**Je cherche un poste de développeur full stack.**
-
-<br/>
-
 ## Technologies
 
 <div align="center">
@@ -91,10 +89,10 @@ Sorti de la formation de **Sonatel Academy** (promotion 8) et certifié à **Bak
 
 ## Expérience
 
-| Période | Poste | Ce que j'ai fait |
+| Période | Rôle | Réalisations |
 |---|---|---|
-| 2025 | **Stagiaire en développement web**, Oukhiri Digital (télétravail) | Tableaux de bord et authentification de ClickDroit, avec React et Node.js |
-| 2025 | **Stagiaire en développement web**, Volkeno (Dakar) | Nu Dem, ClothStore, Easy Portfolio |
+| 2025 | **Développeur web**, Oukhiri Digital (télétravail) | Tableaux de bord et authentification de ClickDroit, avec React et Node.js |
+| 2025 | **Développeur web**, Volkeno (Dakar) | Nu Dem, ClothStore, Easy Portfolio |
 
 <br/>
 
