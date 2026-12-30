@@ -62,8 +62,8 @@ Sorti de la formation de **Sonatel Academy** (promotion 8), j'ai fait deux stage
 </tr>
 <tr>
 <td>
-<a href="https://github.com/mbackeabdoul/Projets_Etudiants_Nodejs">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=Projets_Etudiants_Nodejs&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Backend de cours en ligne" />
+<a href="https://github.com/mbackeabdoul/kaay-jang-backend">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=kaay-jang-backend&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Backend de cours en ligne" />
 </a>
 </td>
 <td>
