@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="162" viewBox="0 0 480 162" role="img" aria-label="Langages les plus utilisés">
+  <rect x="0.5" y="0.5" width="479" height="161" rx="10" fill="#0D0D0D" stroke="#2B2B2B" />
+  <text x="30" y="34" fill="#FF6A13" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="15.5" font-weight="700">Langages les plus utilisés</text>
+  <clipPath id="barClip"><rect x="30" y="52" width="420" height="10" rx="5" /></clipPath>
+  <g clip-path="url(#barClip)">
+    <rect x="30.0" y="52" width="198.0" height="10" fill="#f1e05a" />
+    <rect x="228.0" y="52" width="67.2" height="10" fill="#3178c6" />
+    <rect x="295.2" y="52" width="50.8" height="10" fill="#663399" />
+    <rect x="346.0" y="52" width="43.2" height="10" fill="#41b883" />
+    <rect x="389.2" y="52" width="31.6" height="10" fill="#4F5D95" />
+    <rect x="420.9" y="52" width="29.1" height="10" fill="#e34c26" />
+  </g>
+  <g transform="translate(30, 90)">
+      <circle cx="5" cy="-4" r="5" fill="#f1e05a" />
+      <text x="16" y="0" fill="#F5F2EC" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5">JavaScript <tspan fill="#9E978E">47.2%</tspan></text>
+    </g>
+    <g transform="translate(245, 90)">
+      <circle cx="5" cy="-4" r="5" fill="#3178c6" />
+      <text x="16" y="0" fill="#F5F2EC" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5">TypeScript <tspan fill="#9E978E">16.0%</tspan></text>
+    </g>
+    <g transform="translate(30, 114)">
+      <circle cx="5" cy="-4" r="5" fill="#663399" />
+      <text x="16" y="0" fill="#F5F2EC" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5">CSS <tspan fill="#9E978E">12.1%</tspan></text>
+    </g>
+    <g transform="translate(245, 114)">
+      <circle cx="5" cy="-4" r="5" fill="#41b883" />
+      <text x="16" y="0" fill="#F5F2EC" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5">Vue <tspan fill="#9E978E">10.3%</tspan></text>
+    </g>
+    <g transform="translate(30, 138)">
+      <circle cx="5" cy="-4" r="5" fill="#4F5D95" />
+      <text x="16" y="0" fill="#F5F2EC" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5">PHP <tspan fill="#9E978E">7.5%</tspan></text>
+    </g>
+    <g transform="translate(245, 138)">
+      <circle cx="5" cy="-4" r="5" fill="#e34c26" />
+      <text x="16" y="0" fill="#F5F2EC" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5">HTML <tspan fill="#9E978E">6.9%</tspan></text>
+    </g>
+</svg>
