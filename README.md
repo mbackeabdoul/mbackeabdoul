@@ -17,13 +17,58 @@
 
 <br/>
 
+## Projets phares
+
+<div align="center">
+<table>
+<tr>
+<td>
+<a href="https://github.com/mbackeabdoul/portfolio-AKM">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=portfolio-AKM&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Portfolio AKM" />
+</a>
+</td>
+<td>
+<a href="https://github.com/mbackeabdoul/TINGMA">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=TINGMA&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Tingma" />
+</a>
+</td>
+</tr>
+<tr>
+<td>
+<a href="https://github.com/mbackeabdoul/Kaay_jang">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=Kaay_jang&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Kaay Jang" />
+</a>
+</td>
+<td>
+<a href="https://github.com/mbackeabdoul/kaay-jang-backend">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=kaay-jang-backend&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Kaay Jang Backend" />
+</a>
+</td>
+</tr>
+<tr>
+<td>
+<a href="https://github.com/mbackeabdoul/reservation-salles">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=reservation-salles&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="CampusRoom" />
+</a>
+</td>
+<td>
+<a href="https://github.com/mbackeabdoul/Wanteerma">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=Wanteerma&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Wanteerma" />
+</a>
+</td>
+</tr>
+</table>
+</div>
+
+<br/>
+
 ## À propos
 
 Je suis passé du daara au développement. J'y ai appris la patience, et je l'applique au code : je comprends un problème à fond avant de construire la solution.
 
-Sorti de la formation de **Sonatel Academy** (promotion 8), j'ai fait deux stages, dont un en **télétravail**, et je construis des applications **web et mobile complètes**, de l'interface à la base de données.
+Sorti de la formation de **Sonatel Academy** (promotion 8) et certifié à **Bakeli School of Technology**, j'ai fait deux stages, dont un en **télétravail**, et je construis des applications **web et mobile complètes**, de l'analyse du besoin jusqu'au déploiement et à la maintenance.
 
-**Je cherche un poste de développeur full stack.** En ce moment, j'apprends Flutter.
+**Je cherche un poste de développeur full stack.**
 
 <br/>
 
@@ -32,59 +77,14 @@ Sorti de la formation de **Sonatel Academy** (promotion 8), j'ai fait deux stage
 <div align="center">
 
 **Front-end**<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,tailwind&theme=dark" alt="Front-end" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind&theme=dark" alt="Front-end" />
 
 **Back-end et données**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,laravel,php,mysql,postgres,mongodb&theme=dark" alt="Back-end" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,laravel,php,mysql,postgres,mongodb&theme=dark" alt="Back-end" />
 
 **Mobile et outils**<br/>
 <img src="https://skillicons.dev/icons?i=flutter,dart,git,github,docker&theme=dark" alt="Mobile et outils" />
 
-</div>
-
-<br/>
-
-## Projets
-
-<div align="center">
-<table>
-<tr>
-<td>
-<a href="https://github.com/mbackeabdoul/TINGMA">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=TINGMA&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Tingma" />
-</a>
-</td>
-<td>
-<a href="https://github.com/mbackeabdoul/Kaay_jang">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=Kaay_jang&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Kaay Jang" />
-</a>
-</td>
-</tr>
-<tr>
-<td>
-<a href="https://github.com/mbackeabdoul/kaay-jang-backend">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=kaay-jang-backend&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Backend de cours en ligne" />
-</a>
-</td>
-<td>
-<a href="https://github.com/mbackeabdoul/Gestion-Dahira">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=Gestion-Dahira&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Gestion Dahira" />
-</a>
-</td>
-</tr>
-<tr>
-<td>
-<a href="https://github.com/mbackeabdoul/portfolio-AKM">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=portfolio-AKM&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Portfolio AKM" />
-</a>
-</td>
-<td>
-<a href="https://github.com/mbackeabdoul/Nu-dem-front">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mbackeabdoul&repo=Nu-dem-front&bg_color=0D0D0D&title_color=FF6A13&text_color=F5F2EC&icon_color=FF6A13&border_color=2B2B2B" alt="Nu Dem" />
-</a>
-</td>
-</tr>
-</table>
 </div>
 
 <br/>
